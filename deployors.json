@@ -1,0 +1,32 @@
+{
+  "name": "عبق | متجر عطور",
+  "entry": "index.html",
+  "format": "static-modular",
+  "files": [
+    "index.html",
+    "styles/tokens.css",
+    "styles/base.css",
+    "styles/store.css",
+    "styles/drawer.css",
+    "styles/animations.css",
+    "scripts/store-data.js",
+    "scripts/store-ui.js",
+    "scripts/cart.js",
+    "scripts/product.js",
+    "scripts/checkout.js",
+    "scripts/forms.js",
+    "scripts/navigation.js",
+    "scripts/app.js",
+    "styles/deployors-media.css",
+    "scripts/deployors-media.js",
+    "404.html",
+    "robots.txt",
+    "site.webmanifest",
+    "package.json",
+    "vercel.json",
+    "netlify.toml",
+    ".gitignore",
+    "README.md",
+    "deployors.json"
+  ]
+}

@@ -1,0 +1,20 @@
+
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.7;-webkit-font-smoothing:antialiased}
+.container{width:min(1160px,100% - 2*var(--space));margin-inline:auto}
+section{padding-block:var(--section)}
+h1,h2,h3,h4,.sf-logo{font-family:var(--font-heading)}
+h1{font-size:clamp(2.2rem,6vw,4.4rem);line-height:1.3;font-weight:600;text-wrap:balance}
+h2{font-size:clamp(1.6rem,3.6vw,2.6rem);line-height:1.35;font-weight:600;text-wrap:balance}
+h1+*,h2+*,.eyebrow+*{margin-top:.9rem}
+.eyebrow{font-size:.8rem;font-weight:700;color:var(--accent)}
+.lead{font-size:clamp(1rem,1.6vw,1.2rem);color:var(--muted);max-width:56ch}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.5rem;border-radius:999px;border:1px solid transparent;font:inherit;font-weight:700;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-primary{background:var(--accent);color:var(--accent-ink)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{border-color:var(--line);background:transparent;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.js .reveal{opacity:1;transform:none}}
+::selection{background:color-mix(in srgb,var(--accent) 28%,transparent)}

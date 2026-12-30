@@ -1,0 +1,11 @@
+
+:root{
+--bg:#FFFFFF;--surface:#F7F3EF;--text:#1C1815;--muted:#6E645B;--accent:#9E530E;--accent-ink:#F6F5F2;--accent-2:#D9A05C;
+--line:rgba(28,24,21,.12);--radius:18px;--space:clamp(1rem,2.5vw,1.5rem);--section:clamp(3.5rem,8vw,6.5rem);
+--shadow:0 1px 2px rgba(28,24,21,.05),0 12px 32px -12px rgba(158,83,14,.2);
+--font:"Almarai","Segoe UI",Tahoma,system-ui,sans-serif;--font-heading:"El Messiri","Almarai",serif;
+}
+html[data-theme="dark"]{
+--bg:#100D0A;--surface:#1A1612;--text:#EFE9E0;--muted:#AC9F90;--line:rgba(239,233,224,.11);
+--shadow:0 1px 2px rgba(0,0,0,.4),0 14px 34px -14px rgba(0,0,0,.55);
+}

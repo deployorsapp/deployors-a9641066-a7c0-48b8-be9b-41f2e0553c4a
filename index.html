@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-font="almarai" data-font-heading="el-messiri">
+<head>
+<link rel="stylesheet" href="styles/deployors-media.css"><script src="scripts/deployors-media.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عبق | متجر عطور</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='21' fill='none' stroke='%239E530E' stroke-width='2'/%3E%3Ccircle cx='31.5' cy='31.5' r='9.5' fill='none' stroke='%239E530E' stroke-width='1.5'/%3E%3Cpath d='M14 32C20 26 28 22 34 14' fill='none' stroke='%239E530E' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles/tokens.css">
+<link rel="stylesheet" href="styles/base.css">
+<link rel="stylesheet" href="styles/store.css">
+<link rel="stylesheet" href="styles/drawer.css">
+<link rel="stylesheet" href="styles/animations.css">
+</head>
+<body>
+<header class="site sf-head">
+  <div class="container">
+    <a class="sf-logo" href="#top">
+      <svg width="38" height="38" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <circle cx="24" cy="24" r="21" stroke="var(--accent)" stroke-width="1.5"/>
+        <circle cx="31.5" cy="31.5" r="9.5" stroke="var(--accent)" stroke-width="1.2"/>
+        <path d="M14 32C20 26 28 22 34 14" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <span>عبق</span>
+    </a>
+    <nav class="sf-nav" aria-label="التنقل الرئيسي">
+      <a href="#cats">الأقسام</a>
+      <a href="#products">المنتجات</a>
+      <a href="#story">المميز</a>
+      <a href="#faq">الأسئلة</a>
+    </nav>
+    <label class="sf-search">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" data-shop-search placeholder="ابحث عن عطر" aria-label="ابحث عن عطر">
+    </label>
+    <button type="button" class="theme-btn sf-theme-desktop" data-theme-toggle aria-label="تبديل الوضع الداكن والفاتح"><i data-icon="moon" aria-hidden="true"></i></button>
+    <button type="button" class="sf-cartbtn" data-cart-open aria-label="السلة">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <b data-cart-count>0</b>
+    </button>
+    <button type="button" class="sf-burger" data-nav-open aria-label="فتح القائمة">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<aside class="sf-mnav" data-mnav aria-label="قائمة الهاتف">
+  <button type="button" class="close" data-nav-close aria-label="إغلاق">×</button>
+  <a href="#cats" data-nav-link><i data-icon="grid-2x2" aria-hidden="true"></i>الأقسام</a>
+  <a href="#products" data-nav-link><i data-icon="shopping-bag" aria-hidden="true"></i>المنتجات</a>
+  <a href="#story" data-nav-link><i data-icon="star" aria-hidden="true"></i>المميز</a>
+  <a href="#faq" data-nav-link><i data-icon="circle-help" aria-hidden="true"></i>الأسئلة</a>
+  <button type="button" class="theme-btn" data-theme-toggle aria-label="تبديل الوضع الداكن والفاتح" style="width:auto;justify-content:center;gap:.6rem"><i data-icon="moon" aria-hidden="true"></i>الوضع الداكن</button>
+</aside>
+
+<section class="sf-hero" id="top">
+  <svg class="hero-rings" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+    <circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="3"/>
+  </svg>
+  <div class="container">
+    <div class="sf-copy">
+      <p class="sf-badge"><i></i>تشكيلة العود والمسك وصلت حديثًا</p>
+      <h1>عطر يحكي <em>حضورك</em> من أول لمسة</h1>
+      <p class="lead">عبق يختار لك خلطات شرقية وأزهارًا فاخرة تدوم معك من الصباح حتى السهرة.</p>
+      <div class="sf-actions">
+        <a class="btn btn-primary" href="#products">تسوّق الآن</a>
+        <a class="btn btn-ghost" href="#cats">تصفّح الأقسام</a>
+      </div>
+      <ul class="sf-trust">
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>تغليف فاخر يليق بالهدايا</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>أحجام متعددة تناسب يومك</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>دفع مباشر عبر بوابة المتجر</li>
+      </ul>
+    </div>
+    <div class="sf-stage" role="img" aria-label="المنتج المميز">
+      <span class="sf-ring"></span><span class="sf-ring"></span>
+      <div class="sf-main">
+        <div class="sf-art">
+          <img data-photo="perfume-oud" alt="قارورة عطر عود النخبة">
+          <span class="sf-tag">الأكثر طلبًا</span>
+        </div>
+        <footer>
+          <div><small>عود وشرق</small><b data-hero-name>عود النخبة</b></div>
+          <strong class="sf-price" data-hero-price>459<small>ر.س</small></strong>
+        </footer>
+      </div>
+      <div class="sf-mini">
+        <div class="sf-art"><img data-photo="perfume-glass" alt="" aria-hidden="true"></div>
+        <div><b data-hero-mini>مسك الغروب</b><span data-hero-mini-price>329 ر.س</span></div>
+      </div>
+      <div class="sf-toast" aria-hidden="true"><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></i>أُضيف إلى السلة</div>
+      <div class="sf-opts"><small>اختر الحجم التجريبي</small><div><span>50</span><span class="on">100</span><span>200</span></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="sf-marquee" aria-hidden="true"><div data-marquee></div></div>
+
+<section id="cats">
+  <div class="container">
+    <div class="sf-headrow">
+      <div><p class="eyebrow"><svg class="ring-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="3"/></svg>الأقسام</p>
+      <h2>تسوّق حسب المزاج</h2></div>
+      <a class="sf-link" href="#products">كل العطور ←</a>
+    </div>
+    <div class="sf-cats" data-cats></div>
+  </div>
+</section>
+
+<section id="products" class="sf-band">
+  <div class="container">
+    <div class="sf-headrow">
+      <div><p class="eyebrow">المنتجات</p><h2>تشكيلة عبق</h2></div>
+      <label class="sf-sort">الترتيب
+        <select data-sort>
+          <option value="featured">المختارة أولًا</option>
+          <option value="low">السعر: الأقل</option>
+          <option value="high">السعر: الأعلى</option>
+        </select>
+      </label>
+    </div>
+    <div class="sf-filters" role="group" aria-label="تصفية حسب الفئة" data-filters></div>
+    <div class="sf-grid" data-product-grid></div>
+    <p class="sf-results" data-results aria-live="polite"></p>
+    <div class="sf-empty" data-empty hidden><b>لا توجد نتائج</b><span>جرّب كلمة أخرى أو امسح التصفية</span><button type="button" data-clear>مسح التصفية</button></div>
+  </div>
+</section>
+
+<section id="story" class="sf-dark">
+  <div class="container">
+    <div class="sf-dark-copy">
+      <p class="eyebrow" style="color:var(--accent-2)">تحت الضوء</p>
+      <h2>عود النخبة.. طبقات شرقية تدوم في الأثر</h2>
+      <p>افتتاحية دخانية من العود تتكشّف على عنبر دافئ، ثم تثبت بخلفية كهرمانية تبقى معك ساعات طويلة.</p>
+      <dl>
+        <div><dt>العائلة</dt><dd>عود شرقي</dd></div>
+        <div><dt>الثبات</dt><dd>عالي</dd></div>
+        <div><dt>المناسبات</dt><dd>مسائية وفاخرة</dd></div>
+      </dl>
+      <div class="sf-actions">
+        <button type="button" class="btn btn-primary" data-add-hero>أضف للسلة — 459 ر.س</button>
+        <button type="button" class="btn btn-ghost" data-details-hero>التفاصيل</button>
+      </div>
+    </div>
+    <div class="sf-dark-art">
+      <span class="sf-ring"></span>
+      <div class="sf-art"><img data-photo="perfume-oud" alt="قارورة عود النخبة"></div>
+      <div class="sf-note"><small>مكونات العطر</small><b>عود، عنبر، فانيليا</b></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="sf-headrow">
+      <div><p class="eyebrow"><svg class="ring-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="3"/></svg>تجربة التسوق</p>
+      <h2>كل شيء واضح من أول ضغطة</h2></div>
+    </div>
+    <div class="sf-bento">
+      <article class="c4">
+        <div><h3>سلة تحفظ اختيارك</h3><p>أضف عطورك وعدّل الكمية وراجع طلبك قبل الإرسال.</p></div>
+        <div class="sf-ui">
+          <div class="row"><i></i><span><b>عود النخبة</b><small>الكمية ٢</small></span><strong>918</strong></div>
+          <div class="row"><i></i><span><b>ورد الطائف</b><small>الكمية ١</small></span><strong>389</strong></div>
+          <div class="total"><span>الإجمالي</span><strong>1307 ر.س</strong></div>
+        </div>
+      </article>
+      <article class="c2 tint"><h3>بحث وتصفية فورية</h3><p>اعثر على عطرك بالاسم أو العائلة العطرية.</p><div class="sf-ui pills"><span class="on">الكل</span><span>عود</span><span>مسك</span><span>زهري</span></div></article>
+      <article class="c2"><h3>المفضلة</h3><p>احفظ ما أعجبك وارجع له لاحقًا.</p><div class="sf-ui favs">
+        <i class="on"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></i>
+        <i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></i>
+        <i class="on"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></i>
+      </div></article>
+      <article class="c2 dark"><h3>تفاصيل كل عطر</h3><p>مكونات ووصف وخيارات قبل الإضافة.</p><div class="sf-ui pills"><span>50 مل</span><span class="on">100 مل</span><span>200 مل</span></div></article>
+      <article class="c2 accent"><h3>طلب بخطوات بسيطة</h3><p>بياناتك ثم مراجعة ثم تأكيد.</p><div class="sf-ui bar"><i class="on"></i><i class="on"></i><i></i></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sf-band">
+  <div class="container">
+    <div class="sf-headrow">
+      <div><p class="eyebrow">كيف تطلب</p><h2>من الاختيار إلى التأكيد</h2></div>
+    </div>
+    <ol class="sf-steps">
+      <li><span class="step-num"><b>01</b></span><h3>اختر عطرك</h3><p>تصفّح العائلات العطرية أو ابحث بالاسم.</p></li>
+      <li><span class="step-num"><b>02</b></span><h3>أضفه للسلة</h3><p>حدّد الحجم والكمية المناسبة.</p></li>
+      <li><span class="step-num"><b>03</b></span><h3>أدخل بياناتك</h3><p>الاسم ورقم التواصل والعنوان.</p></li>
+      <li><span class="step-num"><b>04</b></span><h3>أكّد الطلب</h3><p>يصل طلبك لصاحب المتجر مباشرة.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container sf-faq">
+    <div><p class="eyebrow">الأسئلة الشائعة</p>
+    <h2>إجابات سريعة</h2>
+    <p class="lead">أكثر ما يسأل عنه عملاء العطور قبل الطلب.</p></div>
+    <div>
+      <details open><summary>كيف أعرف أن العطر مناسب لي؟</summary><p>وصف كل عطر يذكر عائلته العطرية ومكوناته البارزة، فتقيس ما يناسب ذوقك من عود ومسك وزهور.</p></details>
+      <details><summary>هل تتوفر أحجام مختلفة؟</summary><p>نعم، معظم العطور متوفرة بأحجام ٥٠ و١٠٠ و٢٠٠ مل، والحجم يظهر عند فتح تفاصيل العطر.</p></details>
+      <details><summary>كيف أطلب عطرًا كهدية؟</summary><p>أضف العطر للسلة وأكمل الطلب، ويمكنك كتابة ملاحظة في خانة العنوان تُرفق مع طلبك للمتجر.</p></details>
+      <details><summary>متى يُجهَّز طلبي؟</summary><p>بعد تأكيد الطلب يتواصل معك المتجر لتأكيد التفاصيل وترتيب التوصيل والدفع.</p></details>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="sf-cta">
+      <div><h2>كن أول من يعرف بالجديد</h2><p>اترك وسيلة تواصلك ليصلك جديد التشكيلات أولًا بأول.</p></div>
+      <form data-subscribe novalidate>
+        <input type="text" name="contact" placeholder="رقم الجوال أو البريد" aria-label="رقم الجوال أو البريد" required>
+        <button class="btn btn-primary" type="submit">اشترك</button>
+        <p data-form-note role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="sf-foot">
+  <div class="container">
+    <div>
+      <a class="sf-logo" href="#top">
+        <svg width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="21" stroke="var(--accent-2)" stroke-width="1.5"/>
+          <circle cx="31.5" cy="31.5" r="9.5" stroke="var(--accent-2)" stroke-width="1.2"/>
+          <path d="M14 32C20 26 28 22 34 14" stroke="var(--accent-2)" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span>عبق</span>
+      </a>
+      <p>متجر عطور شرقية وزهرية يختار لك ما يليق بحضورك.</p>
+    </div>
+    <nav aria-label="المتجر"><b>المتجر</b><a href="#cats">الأقسام</a><a href="#products">المنتجات</a><a href="#story">المميز</a></nav>
+    <nav aria-label="المساعدة"><b>المساعدة</b><a href="#faq">الأسئلة الشائعة</a><a href="#top">كيف تطلب</a><a href="#products">سياسة الاستبدال</a></nav>
+    <div><b>تواصل</b><span>بيانات التواصل يضيفها صاحب المتجر من لوحته</span><span>الرد خلال أوقات العمل</span></div>
+  </div>
+  <p class="sf-copy">© عبق — متجر عطور</p>
+</footer>
+
+<aside class="sf-drawer" data-cart hidden aria-label="سلة التسوق">
+  <header><h2>سلة التسوق</h2><button type="button" data-cart-close aria-label="إغلاق">×</button></header>
+  <div class="sf-lines" data-cart-lines></div>
+  <div class="sf-empty" data-cart-empty><b>سلتك فارغة</b><span>أضف عطرًا لتبدأ طلبك</span></div>
+  <footer>
+    <div class="total"><span>الإجمالي</span><strong data-cart-total>0 ر.س</strong></div>
+    <button type="button" class="btn btn-primary" data-checkout>إتمام الطلب</button>
+  </footer>
+</aside>
+
+<div class="sf-scrim" data-scrim hidden></div>
+
+<div class="sf-modal" data-modal hidden role="dialog" aria-modal="true" aria-label="تفاصيل المنتج"></div>
+
+<div class="sf-checkout" data-checkout-view hidden role="dialog" aria-modal="true" aria-label="إتمام الطلب"></div>
+
+<div class="add-toast" data-add-toast hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span data-toast-text></span><button type="button" data-toast-cart>عرض السلة</button></div>
+
+<div class="mobile-cartbar" data-mobile-bar hidden>
+  <div><small style="opacity:.7">إجمالي السلة</small><br><b data-mobile-total>0 ر.س</b></div>
+  <button type="button" data-cart-open>عرض السلة</button>
+</div>
+
+<div data-admin-panel data-admin-kit hidden
+  data-orders-label="الطلبات"
+  data-order-label="الطلب"
+  data-catalog-label="العطور"
+  data-item-label="العطر"
+  data-people-label="العملاء"
+  data-person-label="العميل">
+  <div data-admin-collection="catalog_products" data-admin-fields="name,price,category,description" data-admin-title="العطور"></div>
+  <div data-admin-collection="orders" data-admin-fields="name,phone,city,address,items,total" data-admin-title="الطلبات"></div>
+</div>
+
+<script src="scripts/store-data.js"></script>
+
+<script src="scripts/store-ui.js"></script>
+
+<script src="scripts/cart.js"></script>
+
+<script src="scripts/product.js"></script>
+
+<script src="scripts/checkout.js"></script>
+
+<script src="scripts/forms.js"></script>
+
+<script src="scripts/navigation.js"></script>
+
+<script src="scripts/app.js"></script>
+
+</body>
+</html>

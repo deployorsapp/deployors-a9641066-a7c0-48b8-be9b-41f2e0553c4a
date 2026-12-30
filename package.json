@@ -1,0 +1,9 @@
+{
+  "name": "deployors-site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "عبق | متجر عطور",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
