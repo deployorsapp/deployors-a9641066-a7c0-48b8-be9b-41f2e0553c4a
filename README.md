@@ -1,4 +1,4 @@
-# عبق | متجر عطور
+# شذى — متجر عطور فاخرة
 
 موقع أنشئ باستخدام Deployors.
 
@@ -13,22 +13,21 @@
 ## ملفات التصميم
 
 - `styles/tokens.css`
-- `styles/base.css`
-- `styles/store.css`
-- `styles/drawer.css`
+- `styles/main.css`
+- `styles/responsive.css`
 - `styles/animations.css`
+- `styles/style-2.css`
 - `styles/deployors-media.css`
 
 ## ملفات التفاعل
 
-- `scripts/store-data.js`
-- `scripts/store-ui.js`
-- `scripts/cart.js`
-- `scripts/product.js`
-- `scripts/checkout.js`
-- `scripts/forms.js`
-- `scripts/navigation.js`
 - `scripts/app.js`
+- `scripts/script-2.js`
+- `scripts/script-3.js`
+- `scripts/script-4.js`
+- `scripts/script-5.js`
+- `scripts/script-6.js`
+- `scripts/script-7.js`
 - `scripts/deployors-media.js`
 
 ## التشغيل والرفع

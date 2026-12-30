@@ -2,7 +2,7 @@
   "name": "deployors-site",
   "private": true,
   "version": "1.0.0",
-  "description": "عبق | متجر عطور",
+  "description": "شذى — متجر عطور فاخرة",
   "scripts": {
     "start": "npx serve ."
   }
