@@ -116,7 +116,7 @@ h1+*,h2+*,.eyebrow+*{margin-top:.9rem}
 .sf-add{display:inline-flex;align-items:center;gap:.35rem;padding:.6rem 1rem;border-radius:999px;border:0;background:var(--text);color:var(--bg);font:inherit;font-size:.86rem;font-weight:600;white-space:nowrap;cursor:pointer;transition:background .2s,color .2s}
 .sf-add:hover{background:var(--accent);color:var(--accent-ink)}
 .sf-results{margin-top:1.25rem;color:var(--muted);font-size:.88rem}
-.sf-empty{display:grid;place-items:center;gap:.3rem;padding:3rem 1rem;text-align:center;color:var(--muted)}
+.sf-empty{display:grid;place-items:center;gap:.6rem;padding:3rem 1rem;text-align:center;color:var(--muted)}
 .sf-empty[hidden]{display:none}
 .sf-empty b{color:var(--text);font-size:1.1rem}
 .sf-dark{position:relative;overflow:hidden;background:var(--text);color:var(--bg)}

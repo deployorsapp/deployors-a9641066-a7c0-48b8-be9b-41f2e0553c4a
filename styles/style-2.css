@@ -13,7 +13,7 @@ h1,h2,h3,h4{font-family:var(--font-heading)}
 .sf-sig{position:absolute;pointer-events:none;z-index:0}
 .sf-hero .sf-sig{width:120px;inset-block-end:6%;inset-inline-end:3%;opacity:.35}
 .sf-dark .sf-sig{width:180px;inset-block-end:7%;inset-inline-end:4%;opacity:.4}
-.sf-cta .sf-sig{width:150px;inset-block-start:-18%;inset-inline-end:5%;opacity:.55;color:rgba(255,255,255,.55)}
+.sf-cta .sf-sig{width:150px;inset-block-start:-18%;inset-inline-end:5%;opacity:.55}
 @media(max-width:760px){.sf-hero .sf-sig,.sf-cta .sf-sig{display:none}}
 .sf-opts button{display:grid;place-items:center;min-width:34px;height:34px;padding-inline:.6rem;border-radius:10px;border:1px solid var(--line);font:inherit;font-size:.8rem;font-weight:600;background:none;color:inherit;cursor:pointer}
 .sf-opts button.on{background:var(--text);color:var(--bg);border-color:var(--text)}

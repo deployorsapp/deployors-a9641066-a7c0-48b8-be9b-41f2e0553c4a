@@ -1,5 +1,8 @@
 
 window.S={CUR:"ر.س",products:[],cart:[],favs:new Set(),heroSize:"75 مل"};
+S.on=function(sel,evt,fn){var el=typeof sel==="string"?document.querySelector(sel):sel;if(!el)return false;el.addEventListener(evt,fn);return true};
+S.onAll=function(sel,evt,fn){var list=typeof sel==="string"?document.querySelectorAll(sel):sel;list.forEach(function(el){el.addEventListener(evt,fn)})};
+S.safe=function(fn){try{fn()}catch(e){if(window.console&&console.warn)console.warn("init:",e)}};
 S.esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
 S.fmt=function(n){var v=Number(n);if(!isFinite(v))return "0";var r=Math.round(v*100)/100;return String(r)};
 S.priceHtml=function(price){var v=Number(price);if(!isFinite(v)||v<=0)return "";return '<strong class="sf-price">'+S.fmt(v)+'<small>'+S.CUR+'</small></strong>'};
